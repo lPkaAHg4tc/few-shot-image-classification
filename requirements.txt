@@ -1,0 +1,10 @@
+torch
+torchvision
+transformers
+peft
+scikit-learn
+open_clip_torch
+modelscope
+Pillow
+numpy
+tqdm
